@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Sans&family=Hedvig+Letters+Serif:opsz@12..24&display=swap');
 
 body {
-    background-color: #FDFBEE;
+    background-color: #F7F1FA;
     font-family: 'Hedvig Letters Sans', sans-serif;
     margin: 0;
     padding: 0;
@@ -26,8 +26,8 @@ body {
     top: 132px;
     left: 162px;
     width: 180px;
-    height: auto;
-    cursor: pointer;
+    height: 180px;
+    object-fit: contain;
 }
 
 .flower-two {
@@ -35,8 +35,8 @@ body {
     top: 632px;
     right: 162px;
     width: 180px;
-    height: auto;
-    cursor: pointer;
+    height: 180px;
+    object-fit: contain;
 }
 
 .is-spinning {
@@ -117,52 +117,6 @@ body {
     transform: translateY(0);
 }
 
-/* TEMP: Falling call text animation styles (remove to disable) */
-#call-text-rain {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 40;
-}
-
-body.call-rain-active > *:not(#call-text-rain) {
-    filter: blur(5px);
-    transition: filter 220ms ease;
-}
-
-.call-fall-text {
-    position: absolute;
-    top: -20vh;
-    left: 0;
-    margin: 0;
-    max-width: calc(100vw - 16px);
-    white-space: normal;
-    font-family: 'Hedvig Letters Serif', serif;
-    font-size: clamp(1rem, 4.2vw, 2.5rem);
-    text-align: center;
-    color: #333;
-    opacity: 0.92;
-    transform: translateY(0);
-    animation: call-fall var(--fall-duration, 2800ms) linear forwards;
-}
-
-.call-fall-text.is-fading {
-    transition: opacity 700ms ease;
-    opacity: 0;
-}
-
-@keyframes call-fall {
-    from {
-        transform: translateY(0);
-    }
-
-    to {
-        transform: translateY(120vh);
-    }
-}
-/* END TEMP: Falling call text animation styles */
-
 @media (max-width: 1024px) {
     .hero {
         height: 80vh;
@@ -184,6 +138,7 @@ body.call-rain-active > *:not(#call-text-rain) {
 
     .flower-one, .flower-two {
         width: 150px;
+        height: 150px;
     }
 
     .content-text {
@@ -217,6 +172,7 @@ body.call-rain-active > *:not(#call-text-rain) {
 
     .flower-one, .flower-two {
         width: 120px;
+        height: 120px;
     }
 
     .content-text {
